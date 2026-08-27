@@ -6,7 +6,7 @@ This project was completed as part of an AI & ML Internship. The objective of th
 
 ## Dataset
 
-The project uses the Titanic dataset (`train.csv`), which contains information about Titanic passengers and their survival status.
+The project uses the Titanic dataset (`Titanic-Dataset.csv`), which contains information about Titanic passengers and their survival status.
 
 Some of the features in the dataset include:
 
@@ -39,7 +39,7 @@ The main objective of this project is to perform the following data preprocessin
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook
+- Google Colabotary
 
 ## Project Workflow
 
@@ -115,7 +115,7 @@ titanic_preprocessed.csv
 ```text
 AI-ML-Internship-Task-1/
 │
-├── train.csv
+├── Titanic-Dataset.csv
 ├── titanic_preprocessed.csv
 ├── task1_data_preprocessing.ipynb
 └── README.md

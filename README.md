@@ -1,93 +1,44 @@
-# Task 1: Data Cleaning & Preprocessing
+# Task 1 - Data Cleaning & Preprocessing
 
-## Internship Task
+This is my submission for **Task 1 of the AI & ML Internship**.
 
-This project was completed as part of an AI & ML Internship. The objective of this task is to clean and preprocess raw data so that it can be used effectively for machine learning.
+For this task, I worked with the **Titanic dataset** and performed some basic data cleaning and preprocessing steps using Python.
 
 ## Dataset
 
-The project uses the Titanic dataset (`Titanic-Dataset.csv`), which contains information about Titanic passengers and their survival status.
+The dataset contains information about passengers on the Titanic, including their age, gender, passenger class, fare, and survival status.
 
-## Objective
+Dataset file:
 
-The main objective of this project is to perform the following data preprocessing steps:
+`Titanic-Dataset.csv`
 
-1. Explore the dataset and check basic information.
-2. Identify missing values and data types.
-3. Handle missing values using appropriate techniques.
-4. Convert categorical features into numerical values.
-5. Detect and remove outliers.
-6. Standardize numerical features.
-7. Save the final preprocessed dataset.
+## What I Did
 
-## Technologies Used
+The following preprocessing steps were performed in the notebook:
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Google Colabotary
+* Checked the dataset structure and data types
+* Checked for missing values
+* Handled missing values in `Age` and `Embarked`
+* Removed the `Cabin` column because of the large number of missing values
+* Removed columns that were not needed for the preprocessing
+* Converted categorical columns into numerical values using one-hot encoding
+* Used boxplots to check for outliers
+* Removed outliers using the IQR method
+* Standardized numerical features using `StandardScaler`
+* Saved the cleaned dataset as `titanic_preprocessed.csv`
 
-## Project Workflow
+## Libraries Used
 
-### 1. Data Exploration
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-learn
 
-The dataset is imported using Pandas and explored using:
-- `head()`
-- `shape`
-- `info()`
-- `describe()`
-- Missing value checks
-This helps in understanding the structure and quality of the dataset.
+The notebook was created and run using **Google Colab**.
 
-### 2. Handling Missing Values
-
-The following techniques were used:
-- Missing values in `Age` were filled using the median.
-- Missing values in `Embarked` were filled using the mode.
-- The `Cabin` column was removed because it contained a large number of missing values.
-
-### 3. Removing Unnecessary Columns
-
-The following columns were removed for preprocessing:
-- `PassengerId`
-- `Name`
-- `Ticket`
-These columns were not used in the basic machine learning preprocessing workflow.
-
-### 4. Encoding Categorical Variables
-
-Categorical columns were converted into numerical form using one-hot encoding.
-The encoded features include:
-- `Sex`
-- `Embarked`
-
-### 5. Outlier Detection and Removal
-
-Boxplots were used to visualize outliers in numerical features such as:
-- Age
-- SibSp
-- Parch
-- Fare
-The IQR (Interquartile Range) method was then used to identify and remove outliers.
-
-### 6. Feature Standardization
-
-Numerical features were standardized using Scikit-learn's `StandardScaler`.
-After standardization, the numerical features have approximately:
-- Mean = 0
-- Standard deviation = 1
-
-### 7. Saving the Final Dataset
-
-The cleaned and preprocessed dataset is saved as:
-```text
-titanic_preprocessed.csv
-```
-
-## Project Structure
+## Files
 
 ```text
 AI-ML-Internship-Task-1/
@@ -98,11 +49,13 @@ AI-ML-Internship-Task-1/
 └── README.md
 ```
 
-## Results
+## Output
 
-The Titanic dataset was successfully cleaned and preprocessed. Missing values were handled, unnecessary columns were removed, categorical variables were encoded, outliers were identified and removed using the IQR method, and numerical features were standardized.
+After preprocessing, the cleaned dataset was saved as:
 
-The final dataset is ready for use in machine learning models.
+`titanic_preprocessed.csv`
+
+The notebook contains the complete process along with the outputs and visualizations.
 
 ## Author
 
